@@ -4,8 +4,10 @@ This is the catalog Basecamp users add:
 
 https://raw.githubusercontent.com/aegonmyy/logos-modules-release-base/main/logos-repo.json
 
-Release packages are built on the ameenme build mirror and published
-here. That mirror is not a package source; do not add it.
+Release packages are built and published here by this repo's own
+Actions workflows (Release logos-osm, Release logos-osm-app,
+Release osm-consumer). The old ameenme build mirror is retired;
+do not add it.
 
 ---
 

@@ -1,3 +1,14 @@
+# OSM Distribution Modules - canonical catalog
+
+This is the catalog Basecamp users add:
+
+https://raw.githubusercontent.com/aegonmyy/logos-modules-release-base/main/logos-repo.json
+
+Release packages are built on the ameenme build mirror and published
+here. That mirror is not a package source; do not add it.
+
+---
+
 # logos-modules-release-base
 
 A **fork-me** starting point for running your own Logos module catalog.

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "includes": [
+    {
+      "repo": "https://raw.githubusercontent.com/evice-labs/evice-catalog/main/logos-repo.json",
+      "packages": [
+        {
+          "name": "e_wallet_core",
+          "version": "0.4.4",
+          "rootHash": "44fb4b16ca3034ac5c069776526990bf790451c93c040b3e0c9db7c7ab80ba2a"
+        },
+        {
+          "name": "e_wallet_ui",
+          "version": "0.4.4",
+          "rootHash": "14ba1a75c7ebbfcf9f4c6060e032f70c7039dd08e47cbf73cdbc267ac4215229"
+        }
+      ]
+    }
+  ]
+}
